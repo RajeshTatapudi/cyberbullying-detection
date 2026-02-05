@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+venv*/
+
+# Logs
+*.log
+api.log
+app.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# pip / wheel cache folder (local)
+1.24.2/
+
+# Editor settings
+.vscode/
+.idea/
+
+# tesseract / pytesseract artifacts
+tessdata/
+
+# Ignore user-specific python venv config
+pyvenv.cfg
